@@ -1,0 +1,19 @@
+{
+  "name": "galascii",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "deploy:pelican": "GASCIILAXY_BASE=/galascii/ npm run build && rm -rf ../TheSkyentist.github.io/content/galascii && cp -R dist ../TheSkyentist.github.io/content/galascii && echo 'galascii copied to ../TheSkyentist.github.io/content/galascii'"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "aalib.js": "^2.0.0"
+  }
+}
